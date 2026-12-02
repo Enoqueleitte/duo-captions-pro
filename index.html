@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -252,9 +252,67 @@
       transform: translateY(0);
     }
 
-    .tilt-card {
+       .tilt-card {
       transform-style: preserve-3d;
       transition: transform 0.15s ease-out;
+    }
+
+    /* Blindagem definitiva contra crash de memória no Safari / WebView do iPhone */
+    @media (max-width: 768px) {
+      *,
+      *::before,
+      *::after {
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .cyber-glass,
+      .bf-glass,
+      .standard-card,
+      header,
+      [class*="backdrop-blur"] {
+        background: #091020 !important;
+        background-color: #091020 !important;
+      }
+
+      /* Remove sombras difusas pesadas na GPU do iOS */
+      [class*="shadow-"] {
+        box-shadow: none !important;
+      }
+
+      /* Remove orbes e blurs de fundo */
+      .orb-1,
+      .orb-2,
+      .blur-3xl,
+      .blur-2xl,
+      [class*="blur-["] {
+        display: none !important;
+      }
+
+      /* Bordas leves nos planos sem conic-gradient */
+      .annual-card-wrapper::before,
+      .monthly-bf-wrapper::before,
+      .btn-shimmer::after {
+        display: none !important;
+        content: none !important;
+      }
+
+      .annual-card-wrapper {
+        border: 1.5px solid #facc15 !important;
+        background: #0f172a !important;
+      }
+
+      .monthly-bf-wrapper {
+        border: 1.5px solid #f43f5e !important;
+        background: #161026 !important;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
     }
   </style>
 </head>
@@ -1028,29 +1086,35 @@
   </div>
 
   <script>
-    // Animação de entrada ao rolar a página
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.12 });
+        const isMobile = window.innerWidth <= 768;
 
-    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    // Animação de entrada apenas no desktop (no mobile já nasce visível sem gastar memória)
+    if (isMobile) {
+      document.querySelectorAll('.reveal').forEach((el) => el.classList.add('visible'));
+    } else {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.12 });
 
-    // Efeito 3D no card principal
-    const tiltCard = document.getElementById('heroTiltCard');
-    if (tiltCard) {
-      tiltCard.addEventListener('mousemove', (e) => {
-        const rect = tiltCard.getBoundingClientRect();
-        const x = (e.clientX - rect.left) / rect.width - 0.5;
-        const y = (e.clientY - rect.top) / rect.height - 0.5;
-        tiltCard.style.transform = `perspective(1000px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
-      });
-      tiltCard.addEventListener('mouseleave', () => {
-        tiltCard.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)';
-      });
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+      // Efeito 3D no card principal apenas no desktop
+      const tiltCard = document.getElementById('heroTiltCard');
+      if (tiltCard) {
+        tiltCard.addEventListener('mousemove', (e) => {
+          const rect = tiltCard.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          tiltCard.style.transform = `perspective(1000px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
+        });
+        tiltCard.addEventListener('mouseleave', () => {
+          tiltCard.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)';
+        });
+      }
     }
 
     // Função para copiar o cupom DUOBLACK com fallback seguro para iframes
@@ -1199,18 +1263,20 @@
       }
     }
 
-    setInterval(() => {
-      const box = document.getElementById('simCaptionBox');
-      if (!box) return;
-      if (loopAtivo) {
-        box.classList.add('scale-[1.02]');
-        setTimeout(() => box.classList.remove('scale-[1.02]'), 300);
-      } else {
-        indiceFrase = (indiceFrase + 1) % frasesSimulador.length;
-        document.getElementById('simTextoEn').textContent = frasesSimulador[indiceFrase].en;
-        document.getElementById('simTextoPt').textContent = frasesSimulador[indiceFrase].pt;
-      }
-    }, 3200);
+        if (!isMobile) {
+      setInterval(() => {
+        const box = document.getElementById('simCaptionBox');
+        if (!box) return;
+        if (loopAtivo) {
+          box.classList.add('scale-[1.02]');
+          setTimeout(() => box.classList.remove('scale-[1.02]'), 300);
+        } else {
+          indiceFrase = (indiceFrase + 1) % frasesSimulador.length;
+          document.getElementById('simTextoEn').textContent = frasesSimulador[indiceFrase].en;
+          document.getElementById('simTextoPt').textContent = frasesSimulador[indiceFrase].pt;
+        }
+      }, 3200);
+    }
   </script>
 </body>
 </html>
