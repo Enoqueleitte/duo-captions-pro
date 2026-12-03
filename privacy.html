@@ -14,12 +14,12 @@
       padding: 32px 16px;
     }
     .container {
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
       background: #0f172a;
       border: 1px solid rgba(56, 189, 248, 0.35);
       border-radius: 16px;
-      padding: 32px;
+      padding: 36px;
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
     }
     h1 {
@@ -37,8 +37,8 @@
     h2 {
       font-size: 17px;
       color: #7dd3fc;
-      margin-top: 22px;
-      margin-bottom: 8px;
+      margin-top: 24px;
+      margin-bottom: 10px;
     }
     p, li {
       font-size: 14.5px;
@@ -47,15 +47,26 @@
     }
     ul {
       padding-left: 20px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
+    }
+    li strong {
+      color: #f8fafc;
+    }
+    .highlight-box {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid #38bdf8;
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+      font-size: 14px;
     }
     .divider {
-      margin: 32px 0;
+      margin: 36px 0;
       border: 0;
       border-top: 1px dashed rgba(56, 189, 248, 0.3);
     }
     .footer {
-      margin-top: 28px;
+      margin-top: 32px;
       font-size: 12.5px;
       color: #64748b;
       text-align: center;
@@ -65,44 +76,75 @@
 <body>
   <div class="container">
     <h1>Política de Privacidade — Duo Captions Pro</h1>
-    <div class="subtitle">Última atualização: Novembro de 2026 • Desenvolvido por Enoque Leite</div>
+    <div class="subtitle">Última atualização: Dezembro de 2026 • Controlador de Dados: Enoque Leite</div>
 
-    <h2>1. Finalidade da Extensão</h2>
-    <p>A extensão <strong>Duo Captions Pro - Legendas Duplas</strong> tem como único propósito exibir legendas duplas sincronizadas (Inglês e Português) em reprodutores de vídeo compatíveis (YouTube, Netflix e Amazon Prime Video) para auxiliar no aprendizado de idiomas.</p>
+    <p>Esta Política de Privacidade descreve como o <strong>Duo Captions Pro</strong> ("nós", "nosso" ou "Extensão"), disponível para os navegadores <strong>Google Chrome</strong> e <strong>Microsoft Edge</strong>, coleta, utiliza, armazena e protege as informações dos usuários, em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>, o <strong>Regulamento Geral sobre a Proteção de Dados (GDPR)</strong>, as Políticas do Programa para Desenvolvedores da Chrome Web Store e as Políticas da Loja de Complementos do Microsoft Edge (Microsoft Edge Add-ons).</p>
 
-    <h2>2. Dados Coletados e Como São Utilizados</h2>
+    <h2>1. Finalidade Única da Extensão</h2>
+    <p>A extensão <strong>Duo Captions Pro - Legendas Duplas</strong> (compatível com Google Chrome e Microsoft Edge) tem como finalidade única e exclusiva exibir legendas duplas sincronizadas (Inglês e Português) em reprodutores de vídeo compatíveis (YouTube, Netflix e Amazon Prime Video) para auxiliar no aprendizado de idiomas.</p>
+
+    <h2>2. Dados Coletados, Finalidades e Bases Legais</h2>
+    <p>Aplicamos o princípio da minimização de dados, coletando apenas o estritamente necessário para o funcionamento do serviço:</p>
     <ul>
-      <li><strong>Informações de Identificação e Autenticação (E-mail e Senha):</strong> Coletados exclusivamente quando o usuário opta por fazer login no Plano Pro. Esses dados são transmitidos de forma criptografada (HTTPS) ao servidor de autenticação da extensão apenas para verificar o status ativo da assinatura.</li>
-      <li><strong>Conteúdo do Site (Texto das Legendas):</strong> Quando a extensão está ativada pelo usuário durante um vídeo, o texto das legendas exibidas na página é enviado à API de tradução (Google Translate) em tempo real para gerar a segunda legenda na tela.</li>
-      <li><strong>Armazenamento Local:</strong> Preferências de aparência, idioma, estatísticas de uso e frases salvas no vocabulário ficam armazenados localmente no navegador do próprio usuário (<code>chrome.storage.local</code>), podendo ser exportados em arquivo <code>.txt</code> ou apagados a qualquer momento.</li>
+      <li><strong>Dados de Identificação e Autenticação (E-mail e Senha):</strong> Coletados exclusivamente quando o usuário opta por assinar ou acessar o Plano Pro. São transmitidos de forma criptografada (HTTPS/TLS) ao nosso servidor de autenticação para validar o status da assinatura. <em>Base legal: Execução de contrato.</em></li>
+      <li><strong>Dados de Contato e Faturamento (Número de Telefone e Endereço de Cobrança):</strong> Coletados voluntariamente durante o processo de assinatura/checkout via Stripe. O número de telefone é utilizado estritamente para prevenção contra fraudes, gestão de faturamento, suporte técnico ao assinante e envio de comunicações transacionais ou operacionais essenciais sobre a conta (como avisos de renovação, falhas de pagamento ou atualizações críticas do serviço). Não enviamos spam nem mensagens publicitárias não solicitadas. <em>Base legal: Execução de contrato e legítimo interesse/proteção ao crédito.</em></li>
+      <li><strong>Conteúdo do Site (Texto das Legendas):</strong> Apenas quando a extensão está ativamente ligada pelo usuário durante a reprodução de um vídeo, o texto das legendas exibidas na tela é enviado em tempo real à API de tradução (Google Translate) para gerar a segunda legenda. Nenhum histórico de vídeos assistidos é armazenado em nossos servidores. <em>Base legal: Execução de contrato / fornecimento do serviço solicitado.</em></li>
+      <li><strong>Armazenamento Local (API de armazenamento do navegador / <code>storage.local</code>):</strong> Preferências visuais, idioma, estatísticas de uso e vocabulário salvo ficam armazenados exclusivamente no navegador do usuário (Google Chrome ou Microsoft Edge), podendo ser exportados (<code>.txt</code>) ou apagados a qualquer momento.</li>
     </ul>
 
-    <h2>3. Pagamentos</h2>
-    <p>A extensão não coleta, processa nem armazena dados de cartão de crédito ou informações bancárias. Qualquer assinatura do Plano Pro ocorre externamente em ambiente seguro do processador de pagamentos (Stripe).</p>
+    <h2>3. Processamento de Pagamentos e Operadores Terceiros</h2>
+    <p>A extensão <strong>não coleta, processa ou armazena</strong> números de cartão de crédito, CVV ou dados bancários. Todas as transações financeiras são processadas externamente pela <strong>Stripe</strong>, certificada sob os padrões internacionais de segurança PCI-DSS. Compartilhamos dados estritamente com operadores indispensáveis para a operação técnica (Stripe para pagamentos, Google Cloud/Translate para tradução em tempo real e infraestrutura de hospedagem segura).</p>
 
-    <h2>4. Compartilhamento e Venda de Dados</h2>
-    <p>Nós <strong>não vendemos, alugamos ou transferimos</strong> dados pessoais ou de navegação dos usuários a terceiros para fins publicitários, comerciais ou de análise de crédito.</p>
+    <h2>4. Uso Limitado de Dados (Chrome Web Store e Microsoft Edge) e Não Comercialização</h2>
+    <div class="highlight-box">
+      Nós <strong>não vendemos, alugamos, comercializamos ou transferimos</strong> dados pessoais (incluindo e-mail, telefone ou histórico de navegação) a terceiros para fins de publicidade, marketing de terceiros, corretagem de dados ou análise de crédito. O uso das informações recebidas respeita integralmente a Política de Dados do Usuário da Chrome Web Store (incluindo os requisitos de Uso Limitado) e as diretrizes de privacidade do Microsoft Edge Add-ons.
+    </div>
+
+    <h2>5. Segurança, Retenção e Transferência Internacional</h2>
+    <p>Adotamos medidas técnicas e administrativas de segurança (criptografia em trânsito via HTTPS, controle de acesso restrito e hash seguro de credenciais) para proteger os dados contra acesso não autorizado, perda ou alteração. Os dados cadastrais (e-mail e telefone) são mantidos apenas enquanto a conta estiver ativa ou pelo prazo exigido por obrigações legais e fiscais. Como utilizamos infraestrutura em nuvem global, os dados podem ser processados em servidores fora do Brasil, sempre sob cláusulas contratuais padrão e rigorosos níveis de proteção.</p>
+
+    <h2>6. Direitos do Titular dos Dados (LGPD / GDPR)</h2>
+    <p>Você tem o direito de, a qualquer momento e mediante requisição gratuita:</p>
+    <ul>
+      <li>Confirmar a existência de tratamento e acessar seus dados pessoais armazenados;</li>
+      <li>Corrigir dados incompletos, inexatos ou desatualizados (como alteração de e-mail ou telefone);</li>
+      <li>Solicitar o cancelamento de comunicações operacionais não obrigatórias ou a exclusão definitiva dos seus dados de nossos servidores (respeitadas as retenções legais obrigatórias de registros fiscais);</li>
+      <li>Revogar o consentimento, quando aplicável, ou desinstalar a extensão no Google Chrome ou Microsoft Edge para apagar imediatamente todos os dados locais.</li>
+    </ul>
+    <p>Para exercer qualquer um desses direitos, envie um e-mail para: <strong>enoque.paulino.leite@gmail.com</strong>. Responderemos à sua solicitação em até 15 dias.</p>
 
     <hr class="divider">
 
     <h1>Privacy Policy — Duo Captions Pro (English)</h1>
-    <div class="subtitle">Last updated: November 2026 • Developed by Enoque Leite</div>
+    <div class="subtitle">Last updated: December 2026 • Data Controller: Enoque Leite</div>
+
+    <p>This Privacy Policy explains how <strong>Duo Captions Pro</strong> ("we", "our", or "Extension"), available for <strong>Google Chrome</strong> and <strong>Microsoft Edge</strong> browsers, collects, uses, stores, and protects user information in compliance with the <strong>Brazilian General Data Protection Law (LGPD)</strong>, the <strong>EU General Data Protection Regulation (GDPR)</strong>, the <strong>Chrome Web Store Developer Program Policies</strong>, and the <strong>Microsoft Edge Add-ons Developer Policies</strong>.</p>
 
     <h2>1. Single Purpose</h2>
-    <p><strong>Duo Captions Pro</strong> is designed solely to display synchronized bilingual subtitles (English and Portuguese) on supported video players (YouTube, Netflix, and Amazon Prime Video) to assist users with language learning.</p>
+    <p><strong>Duo Captions Pro</strong> (for Google Chrome and Microsoft Edge) is designed solely to display synchronized bilingual subtitles (English and Portuguese) on supported video players (YouTube, Netflix, and Amazon Prime Video) to assist users with language learning.</p>
 
-    <h2>2. Data Collection and Usage</h2>
+    <h2>2. Data Collection, Purposes, and Legal Bases</h2>
     <ul>
-      <li><strong>Personally Identifiable &amp; Authentication Information (Email and Password):</strong> Collected only when a user chooses to sign in to a Pro account. Credentials are transmitted securely over HTTPS to our authentication server strictly to validate subscription status.</li>
-      <li><strong>Website Content (Subtitle Text):</strong> While active on a supported video page, caption text is sent to the translation service (<code>translate.googleapis.com</code>) solely to display real-time translated subtitles.</li>
-      <li><strong>Local Storage:</strong> User settings, usage counters, and saved vocabulary phrases are stored locally in the user's browser (<code>chrome.storage.local</code>).</li>
+      <li><strong>Identification &amp; Authentication Data (Email and Password):</strong> Collected strictly when a user chooses to subscribe or sign in to a Pro account. Credentials are transmitted securely via HTTPS/TLS to our authentication server solely to validate subscription status. <em>Legal basis: Performance of a contract.</em></li>
+      <li><strong>Contact &amp; Billing Data (Phone Number and Billing Address):</strong> Voluntarily provided during checkout/billing via Stripe. The phone number is used strictly for fraud prevention, billing management, customer support, and essential transactional/account communications (such as renewal notices, payment issues, or critical service updates). We do not send unsolicited marketing or spam. <em>Legal basis: Performance of a contract and legitimate interest.</em></li>
+      <li><strong>Website Content (Subtitle Text):</strong> Only when actively enabled by the user during video playback, caption text is sent in real time to the translation API (<code>translate.googleapis.com</code>) solely to render bilingual subtitles. No viewing history is stored on our servers.</li>
+      <li><strong>Local Storage (Browser Storage API / <code>storage.local</code>):</strong> Appearance settings, usage statistics, and saved vocabulary phrases are stored locally in the user's browser (Google Chrome or Microsoft Edge) and can be exported or deleted at any time.</li>
     </ul>
 
-    <h2>3. Data Sharing</h2>
-    <p>User data is never sold, transferred to third parties outside of core translation/authentication functionality, or used for advertising or creditworthiness purposes.</p>
+    <h2>3. Payment Processing &amp; Third-Party Processors</h2>
+    <p>We <strong>do not collect, process, or store</strong> credit card numbers or banking details. All payments are handled externally by <strong>Stripe</strong> (PCI-DSS compliant). Data is shared solely with essential service providers required to operate the extension (Stripe for billing/payments, Google APIs for real-time translation, and secure cloud hosting).</p>
 
-    <h2>4. Data Retention, Deletion &amp; Contact</h2>
-    <p>Local data can be cleared at any time by uninstalling the extension or clearing browser storage. To request the deletion of your Pro account email from our authentication server or for privacy inquiries, contact: <strong>enoque.paulino.leite@gmail.com</strong>.</p>
+    <h2>4. Limited Use &amp; No Data Selling</h2>
+    <div class="highlight-box">
+      User data (including email addresses, phone numbers, and browsing activity) is <strong>never sold, rented, or transferred</strong> to third parties for advertising, data brokering, or creditworthiness purposes. Our handling of user data strictly adheres to the Chrome Web Store User Data Policy (including Limited Use requirements) and Microsoft Edge Add-ons privacy guidelines.
+    </div>
+
+    <h2>5. Security, Retention &amp; International Transfers</h2>
+    <p>We implement industry-standard security safeguards (HTTPS encryption in transit, hashed credentials, and restricted access controls). Account data (email and phone number) is retained only while your account remains active or as required by applicable tax and legal obligations. Data may be processed on secure global cloud servers subject to standard data protection safeguards.</p>
+
+    <h2>6. Your Privacy Rights &amp; Data Deletion</h2>
+    <p>Local data can be cleared at any time by uninstalling the extension from Google Chrome or Microsoft Edge, or by clearing browser storage. Under LGPD and GDPR, you have the right to access, rectify, export, or request the permanent deletion of your personal data (email and phone number) from our records, subject to statutory retention obligations.</p>
+    <p>To exercise your rights or for privacy inquiries, contact our Data Controller at: <strong>enoque.paulino.leite@gmail.com</strong>.</p>
 
     <div class="footer">
       <a href="index.html" style="color: #38bdf8; text-decoration: none;">← Voltar para o site Duo Captions Pro</a>
