@@ -972,46 +972,96 @@
 
   <!-- FAQ em Acordeão -->
   <section id="faq" class="max-w-5xl mx-auto px-5 py-8 reveal">
-    <div class="cyber-glass rounded-3xl p-6 sm:p-8 space-y-5">
-      <div class="space-y-1">
-        <span class="text-xs font-extrabold uppercase tracking-wider text-sky-400">Dúvidas Frequentes</span>
-        <h3 class="text-xl sm:text-2xl font-black text-white">Perguntas antes de começar</h3>
+    <div class="cyber-glass rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div class="space-y-1">
+          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-sky-500/15 border border-sky-400/35 text-sky-300">
+            Dúvidas Frequentes
+          </span>
+          <h3 class="text-xl sm:text-2xl font-black text-white">Tudo o que você precisa saber antes de instalar</h3>
+        </div>
+        <span class="text-xs text-slate-400">Clique nas perguntas abaixo para expandir</span>
       </div>
 
       <div class="space-y-3 text-sm">
-<details open class="group rounded-xl bg-slate-950/75 border border-sky-400/50 p-4 transition">
-  <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-2">
-    <span>O Duo Captions Pro é um curso de inglês?</span>
-    <span class="text-sky-400 font-black group-open:rotate-45 transition-transform">+</span>
-  </summary>
-  <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
-    <strong>Não.</strong> O Duo Captions Pro é uma <strong>extensão (ferramenta) para navegador</strong> (Google Chrome e Microsoft Edge). Ele não vende aulas gravadas nem apostilas: você instala no computador e ele adiciona legendas duplas (Inglês + Português), dicionário com 1 clique e repetição de trechos diretamente nos vídeos do YouTube, Netflix e Prime Video.
-  </p>
-</details>
-        <details class="group rounded-xl bg-slate-950/75 border border-slate-800 open:border-sky-400/50 p-4 transition">
-          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-2">
-            <span>Preciso cadastrar cartão de crédito para usar os 10 minutos grátis por dia?</span>
-            <span class="text-sky-400 font-black group-open:rotate-45 transition-transform">+</span>
+        <!-- 1. Produto / Curso / Certificado -->
+        <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
+          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
+            <span class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-sky-500/15 border border-sky-400/30 text-sky-300 text-[10px] font-black uppercase shrink-0">Produto</span>
+              <span>O Duo Captions Pro é um curso de inglês ou emite certificado?</span>
+            </span>
+            <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
           </summary>
           <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
-            Não. Basta instalar a extensão no Chrome ou Edge e dar play no vídeo. Seus 10 minutos gratuitos são renovados automaticamente todos os dias, sem pedir cartão ou cadastro prévio.
+            <strong>Não.</strong> O Duo Captions Pro é uma <strong>extensão (ferramenta) para navegador</strong> (Google Chrome e Microsoft Edge) e <strong>não emite certificado</strong>. Ele não vende aulas gravadas nem apostilas: você instala no computador e ele exibe legendas duplas (Inglês + Português ao mesmo tempo), dicionário com 1 clique e repetição de trechos diretamente nos vídeos do YouTube, Netflix e Prime Video.
           </p>
         </details>
 
-        <details class="group rounded-xl bg-slate-950/75 border border-slate-800 open:border-sky-400/50 p-4 transition">
-          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-2">
-            <span>Como funciona o desconto de 50% OFF com o cupom DUOBLACK?</span>
-            <span class="text-sky-400 font-black group-open:rotate-45 transition-transform">+</span>
+        <!-- 2. Compatibilidade Celular x PC -->
+        <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
+          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
+            <span class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-indigo-500/15 border border-indigo-400/35 text-indigo-300 text-[10px] font-black uppercase shrink-0">Dispositivos</span>
+              <span>Funciona no celular ou apenas no computador e notebook?</span>
+            </span>
+            <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
+          </summary>
+          <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
+            Por ser uma extensão de navegador, funciona exclusivamente em <strong>computadores e notebooks</strong> (Windows, Mac ou Linux) utilizando o <strong>Google Chrome</strong> ou o <strong>Microsoft Edge</strong>. Não funciona em aplicativos de celular (iPhone ou Android) nem em Smart TVs.
+          </p>
+        </details>
+
+        <!-- 3. Teste Grátis -->
+        <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-emerald-400/55 p-4 transition">
+          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
+            <span class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 text-[10px] font-black uppercase shrink-0">Grátis</span>
+              <span>Preciso cadastrar cartão de crédito para usar os 10 minutos grátis por dia?</span>
+            </span>
+            <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
+          </summary>
+          <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
+            <strong>Não.</strong> Basta instalar a extensão no Chrome ou Edge e dar play no vídeo. Seus <strong>10 minutos gratuitos</strong> são renovados automaticamente todos os dias, sem pedir cartão de crédito ou cadastro prévio.
+          </p>
+        </details>
+
+        <!-- 4. Requisitos dos Vídeos -->
+        <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
+          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
+            <span class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-sky-500/15 border border-sky-400/30 text-sky-300 text-[10px] font-black uppercase shrink-0">Uso</span>
+              <span>Funciona em qualquer vídeo do YouTube, Netflix e Prime Video?</span>
+            </span>
+            <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
+          </summary>
+          <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
+            Funciona em qualquer vídeo, filme ou série que possua <strong>legenda (CC) disponível no player</strong> (incluindo legendas geradas automaticamente pelo YouTube). Caso um vídeo específico não tenha nenhuma faixa de legenda ativada na plataforma, não há texto para traduzir.
+          </p>
+        </details>
+
+        <!-- 5. Cupom Black Friday -->
+        <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-amber-400/55 p-4 transition">
+          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
+            <span class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-amber-400/15 border border-amber-400/40 text-yellow-300 text-[10px] font-black uppercase shrink-0">Oferta</span>
+              <span>Como funciona o desconto de 50% OFF com o cupom DUOBLACK?</span>
+            </span>
+            <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
           </summary>
           <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
             No checkout do Plano Mensal na Stripe, clique em <strong>"Adicionar código promocional"</strong> e cole <strong class="text-yellow-300">DUOBLACK</strong>. O primeiro mês cai de R$ 12,90 para <strong>R$ 6,45</strong>. A partir do segundo mês, a renovação segue no valor normal de R$ 12,90/mês.
           </p>
         </details>
 
-        <details class="group rounded-xl bg-slate-950/75 border border-slate-800 open:border-sky-400/50 p-4 transition">
-          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-2">
-            <span>Posso cancelar a assinatura sozinho a qualquer momento?</span>
-            <span class="text-sky-400 font-black group-open:rotate-45 transition-transform">+</span>
+        <!-- 6. Cancelamento -->
+        <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
+          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
+            <span class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-rose-500/15 border border-rose-400/35 text-rose-300 text-[10px] font-black uppercase shrink-0">Assinatura</span>
+              <span>Posso cancelar a assinatura sozinho a qualquer momento?</span>
+            </span>
+            <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
           </summary>
           <div class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed space-y-2">
             <p>
@@ -1028,15 +1078,34 @@
           </div>
         </details>
 
-        <details class="group rounded-xl bg-slate-950/75 border border-slate-800 open:border-sky-400/50 p-4 transition">
-          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-2">
-            <span>A extensão lê meu histórico de navegação ou senhas?</span>
-            <span class="text-sky-400 font-black group-open:rotate-45 transition-transform">+</span>
+        <!-- 7. Privacidade -->
+        <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
+          <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
+            <span class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 text-[10px] font-black uppercase shrink-0">Segurança</span>
+              <span>A extensão lê meu histórico de navegação ou senhas?</span>
+            </span>
+            <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
           </summary>
           <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
-            Nunca. O Duo Captions Pro atua exclusivamente na camada de legendas dos players compatíveis (YouTube, Netflix e Prime Video — com o recurso de Loop Infinito exclusivo para YouTube) e salva seu banco de vocabulário localmente no seu navegador.
+            <strong>Nunca.</strong> O Duo Captions Pro atua exclusivamente na camada de legendas dos players compatíveis (YouTube, Netflix e Prime Video — com o recurso de Loop Infinito exclusivo para YouTube) e salva seu banco de vocabulário localmente no seu navegador.
           </p>
         </details>
+      </div>
+
+      <!-- Chamada final após sanar as dúvidas -->
+      <div class="pt-4 border-t border-sky-500/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+        <p class="text-xs sm:text-sm text-slate-300">
+          Pronto para testar na prática com <strong class="text-emerald-300">10 minutos grátis por dia</strong>?
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-2.5">
+          <a href="#instalar" class="px-4 py-2.5 rounded-xl text-xs font-extrabold bg-sky-500/15 border border-sky-400/45 text-sky-300 hover:bg-sky-500/25 transition">
+            🧩 Instalar Grátis
+          </a>
+          <a href="#planos" class="btn-shimmer btn-bf px-4 py-2.5 rounded-xl text-xs font-black">
+            🔥 Garantir 50% OFF
+          </a>
+        </div>
       </div>
     </div>
   </section>
