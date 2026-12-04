@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Duo Captions Pro — Black Friday: 50% OFF no Primeiro Mês!</title>
+  <title>Duo Captions Pro v15.6.4 — Black Friday: 50% OFF no Primeiro Mês!</title>
   <link rel="icon" type="image/png" href="https://i.imgur.com/fmMUiiQ.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
@@ -101,7 +101,6 @@
       height: 100%;
     }
 
-    /* Destaque Black Friday no Plano Mensal */
     .monthly-bf-wrapper {
       position: relative;
       border-radius: 1.25rem;
@@ -199,12 +198,6 @@
       box-shadow: 0 12px 34px rgba(250, 204, 21, 0.55);
     }
 
-    .btn-cyan {
-      background: linear-gradient(90deg, #0284c7 0%, #4f46e5 100%);
-      color: #ffffff;
-      box-shadow: 0 8px 28px rgba(2, 132, 199, 0.38);
-    }
-
     @keyframes btnGlowPulse {
       0%, 100% {
         box-shadow: 0 0 18px rgba(56, 189, 248, 0.45), 0 0 36px rgba(79, 70, 229, 0.25);
@@ -231,7 +224,6 @@
       background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(14, 116, 144, 0.28) 100%);
       border: 1px solid rgba(56, 189, 248, 0.6);
       color: #e0f2fe;
-      animation: btnGlowPulse 2.8s ease-in-out infinite 1.4s;
       transition: transform 0.25s ease, filter 0.25s ease, border-color 0.25s ease;
     }
 
@@ -252,7 +244,7 @@
       transform: translateY(0);
     }
 
-       .tilt-card {
+    .tilt-card {
       transform-style: preserve-3d;
       transition: transform 0.15s ease-out;
     }
@@ -277,12 +269,10 @@
         background-color: #091020 !important;
       }
 
-      /* Remove sombras difusas pesadas na GPU do iOS */
       [class*="shadow-"] {
         box-shadow: none !important;
       }
 
-      /* Remove orbes e blurs de fundo */
       .orb-1,
       .orb-2,
       .blur-3xl,
@@ -291,7 +281,6 @@
         display: none !important;
       }
 
-      /* Bordas leves nos planos sem conic-gradient */
       .annual-card-wrapper::before,
       .monthly-bf-wrapper::before,
       .btn-shimmer::after {
@@ -363,12 +352,20 @@
           >
         </div>
         <div>
-          <span class="text-lg font-extrabold tracking-tight text-gradient-cyan">Duo Captions Pro</span>
+          <div class="flex items-center gap-2">
+            <span class="text-lg font-extrabold tracking-tight text-gradient-cyan">Duo Captions Pro</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-sky-500/15 border border-sky-400/40 text-sky-300">
+              v15.6.4
+            </span>
+          </div>
           <p class="text-[11px] text-slate-400">Extensão para Chrome e Edge</p>
         </div>
       </a>
 
       <div class="flex items-center gap-2 sm:gap-3 flex-wrap justify-end">
+        <a href="#novidades" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-extrabold bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 hover:bg-emerald-500/25 transition">
+          ✨ Novidades v15.6.4
+        </a>
         <a href="#black-friday" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-extrabold bg-rose-500/15 border border-rose-400/45 text-rose-300 hover:bg-rose-500/25 transition">
           🏷️ Cupom 50% OFF
         </a>
@@ -383,19 +380,19 @@
   </header>
 
   <!-- Hero Section -->
-  <section class="max-w-6xl mx-auto px-5 pt-12 pb-12">
+  <section class="max-w-6xl mx-auto px-5 pt-12 pb-10">
     <div class="grid lg:grid-cols-12 gap-10 items-center">
       <div class="lg:col-span-6 space-y-6 reveal">
         <div class="flex flex-wrap items-center gap-2">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-500/15 border border-rose-400/40 text-rose-300 text-xs font-extrabold shadow-sm">
-            <span>🔥 ESPECIAL BLACK FRIDAY: 50% OFF NO 1º MÊS</span>
+            <span>🔥 BLACK FRIDAY: 50% OFF NO 1º MÊS</span>
           </div>
           <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/35 text-sky-300 text-xs font-semibold">
             <span class="relative flex h-2 w-2">
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
             </span>
-            <span>10 min grátis/dia</span>
+            <span>Nova v15.6.4 no Chrome • 10 min grátis/dia</span>
           </div>
         </div>
 
@@ -404,32 +401,32 @@
         </h1>
 
         <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-  <strong>Não é curso nem vídeo-aula:</strong> é uma extensão leve para <strong>Google Chrome e Microsoft Edge</strong> que exibe legendas em <strong>Inglês e Português ao mesmo tempo</strong> direto no player que você já assiste.
-</p>
+          <strong>Não é curso nem vídeo-aula:</strong> é uma extensão leve para <strong>Google Chrome e Microsoft Edge</strong> que exibe legendas em <strong>Inglês e Português (e +30 idiomas no Pro)</strong> ao mesmo tempo direto no player, com <strong>ocultação automática da legenda nativa</strong>.
+        </p>
 
         <ul class="space-y-3 text-sm sm:text-base text-slate-200">
-          <li class="flex items-center gap-3">
-            <span class="w-6 h-6 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
-            <span><strong>Legendas Duplas em Tempo Real:</strong> Inglês em cima, Português embaixo.</span>
+          <li class="flex items-start gap-3">
+            <span class="w-6 h-6 mt-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+            <span><strong>Legendas Duplas Sem Sobreposição:</strong> Inglês em cima, Português embaixo, ocultando a legenda nativa do player.</span>
           </li>
-          <li class="flex items-center gap-3">
-            <span class="w-6 h-6 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
-            <span><strong>Loop Infinito de Frases no YouTube (♾️):</strong> Rebobine a fala exata até compreender 100%.</span>
+          <li class="flex items-start gap-3">
+            <span class="w-6 h-6 mt-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+            <span><strong>Novo Painel Flutuante Nativo (v15.6.4):</strong> Controles rápidos dentro do vídeo, inclusive em <strong>Tela Cheia</strong> sem falhas.</span>
           </li>
-          <li class="flex items-center gap-3">
-            <span class="w-6 h-6 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
-            <span><strong>Vocabulário & Pronúncia:</strong> Salve frases com 1 clique e revise no seu banco de vocabulário.</span>
+          <li class="flex items-start gap-3">
+            <span class="w-6 h-6 mt-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+            <span><strong>Loop Infinito no YouTube (♾️) & Anki:</strong> Rebobine a fala exata e exporte seu vocabulário em .CSV ou .TXT.</span>
           </li>
         </ul>
 
         <div class="pt-2 flex flex-wrap gap-3">
-  <a href="#instalar" class="btn-shimmer btn-cyan px-6 py-3.5 rounded-xl font-extrabold text-sm">
-    🧩 Instalar Extensão Grátis (Chrome / Edge)
-  </a>
-  <a href="#planos" class="btn-shimmer btn-bf px-6 py-3.5 rounded-xl font-black text-sm">
-    🔥 Ver Planos Pro (50% OFF)
-  </a>
-</div>
+          <a href="#instalar" class="btn-shimmer btn-cyan px-6 py-3.5 rounded-xl font-extrabold text-sm">
+            🧩 Instalar Extensão Grátis (Chrome / Edge)
+          </a>
+          <a href="#planos" class="btn-shimmer btn-bf px-6 py-3.5 rounded-xl font-black text-sm">
+            🔥 Ver Planos Pro (50% OFF)
+          </a>
+        </div>
       </div>
 
       <div class="lg:col-span-6 reveal">
@@ -443,6 +440,59 @@
               class="w-full h-auto object-cover block transition-transform duration-500 hover:scale-[1.02]"
             >
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVIDADES DA VERSÃO 15.6.4 -->
+  <section id="novidades" class="max-w-6xl mx-auto px-5 py-6 reveal">
+    <div class="cyber-glass rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-sky-500/20 pb-4">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 mb-2">
+            🚀 Atualização Oficial • Versão 15.6.4
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white">
+            O que há de novo no Duo Captions Pro
+          </h2>
+        </div>
+        <a href="#instalar" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl text-xs font-extrabold bg-sky-500/15 border border-sky-400/45 text-sky-300 hover:bg-sky-500/25 transition shrink-0">
+          Baixar v15.6.4 no Chrome →
+        </a>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-4 rounded-2xl bg-slate-950/90 border border-sky-400/35 space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-sky-500/15 border border-sky-400/40 flex items-center justify-center text-lg">🎛️</div>
+          <h3 class="text-sm font-extrabold text-white">Painel Flutuante Nativo em Tela Cheia</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Novo painel de <strong>Controles Rápidos</strong> renderizado diretamente na tela, funcionando 100% em janela normal e <strong>tela cheia</strong> no YouTube, Netflix e Prime Video.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-slate-950/90 border border-emerald-400/35 space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-400/40 flex items-center justify-center text-lg">🧹</div>
+          <h3 class="text-sm font-extrabold text-white">Ocultação Reforçada da Legenda Nativa</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Esconde automaticamente a legenda original dos players para evitar dois textos sobrepostos e manter a tela limpa durante todo o vídeo.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-slate-950/90 border border-amber-400/35 space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-400/40 flex items-center justify-center text-lg">🌍</div>
+          <h3 class="text-sm font-extrabold text-white">32 Idiomas + Alerta Inteligente de CC</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Detecção automática de idioma, <strong>32 idiomas liberados no Pro</strong> e aviso imediato caso o vídeo esteja rodando sem legenda oculta (CC) ativada.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-slate-950/90 border border-purple-400/35 space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-purple-500/15 border border-purple-400/40 flex items-center justify-center text-lg">⚡</div>
+          <h3 class="text-sm font-extrabold text-white">Login Rápido e Cronômetro Ao Vivo</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Login com tecla <kbd class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 font-mono text-[10px]">Enter</kbd>, proteção de sessão única na conta Pro e contagem regressiva ao vivo dos 10 min grátis diários.
+          </p>
         </div>
       </div>
     </div>
@@ -465,7 +515,7 @@
           </h2>
 
           <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-            Aproveite a Black Friday do <strong>Duo Captions Pro</strong> para desbloquear legendas duplas ilimitadas, Loop Infinito no YouTube (♾️) e mineração de vocabulário pagando apenas <strong class="text-yellow-300">R$ 6,45 no primeiro mês</strong> (de R$ 12,90).
+            Aproveite a Black Friday do <strong>Duo Captions Pro</strong> para desbloquear legendas duplas ilimitadas em 32 idiomas, Loop Infinito no YouTube (♾️) e mineração de vocabulário pagando apenas <strong class="text-yellow-300">R$ 6,45 no primeiro mês</strong> (de R$ 12,90).
           </p>
 
           <div class="flex flex-wrap items-center gap-4 pt-1 text-xs text-slate-300">
@@ -515,10 +565,10 @@
     </div>
   </section>
 
-  <!-- Seção de Instalação -->
+  <!-- Seção de Instalação (Status Chrome v15.6.4 vs Edge em análise) -->
   <section id="instalar" class="max-w-5xl mx-auto px-5 py-10 reveal">
-    <div class="cyber-glass rounded-3xl p-6 sm:p-9 text-center space-y-6">
-      <div class="space-y-2">
+    <div class="cyber-glass rounded-3xl p-6 sm:p-9 space-y-7">
+      <div class="text-center space-y-2">
         <span class="inline-block px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-emerald-500/15 border border-emerald-400/40 text-emerald-300">
           Instalação Gratuita em 1 Clique
         </span>
@@ -530,65 +580,141 @@
         </p>
       </div>
 
-      <!-- Botões com ícones dos navegadores/lojas -->
-      <div class="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto pt-1">
-        <a
-          href="https://chromewebstore.google.com/detail/pcfpiffgnfjlkifnpicpnplilpmacggi?utm_source=item-share-cb"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-shimmer btn-cyan flex items-center justify-center gap-3 py-4 px-5 rounded-2xl font-extrabold text-sm"
-        >
-          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
-            <circle cx="12" cy="12" r="4" fill="currentColor"/>
-            <path d="M12 8h8.6M8.5 14L4.2 6.6M15.5 14l-4.3 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-          <span>Disponível na Chrome Web Store</span>
-        </a>
+      <!-- Cards das Lojas com Status Claro de Versão -->
+      <div class="grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
+        <!-- Google Chrome (Mais Atualizada) -->
+        <div class="rounded-2xl bg-slate-950/90 border border-sky-400/50 p-4 flex flex-col justify-between gap-3.5 shadow-lg shadow-sky-500/10">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-black bg-emerald-500/15 border border-emerald-400/40 text-emerald-300">
+              ✅ Versão mais recente (v15.6.4)
+            </span>
+            <span class="text-[11px] font-semibold text-sky-300">Recomendado</span>
+          </div>
 
-        <a
-          href="https://microsoftedge.microsoft.com/addons/detail/duo-captions-pro-legend/idpbhembijldcokjpmfifglgfkofploj?hl=pt-BR"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-shimmer btn-edge-glow flex items-center justify-center gap-3 py-4 px-5 rounded-2xl font-extrabold text-sm"
-        >
-          <svg class="w-5 h-5 shrink-0 text-sky-400" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M21 12a9 9 0 1 1-9-9c3.8 0 7 2.4 8.3 5.7.4 1-.3 2.3-1.4 2.3H12a3 3 0 1 0 2.6 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <span>Disponível na Microsoft Edge</span>
-        </a>
-      </div>
-
-      <!-- Faixa de compatibilidade com badges tipográficos (100% segura juridicamente) -->
-      <div class="pt-5 border-t border-sky-500/15 space-y-3">
-        <p class="text-[11px] font-bold uppercase tracking-widest text-slate-400">
-          Compatível com as principais plataformas de vídeo
-        </p>
-        <div class="flex flex-wrap items-center justify-center gap-3">
-          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950/90 border border-red-500/35 text-slate-100 text-xs font-extrabold shadow-sm">
-            <svg class="w-3.5 h-3.5 text-red-500" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M8 5v14l11-7z"/>
+          <a
+            href="https://chromewebstore.google.com/detail/pcfpiffgnfjlkifnpicpnplilpmacggi?utm_source=item-share-cb"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-shimmer btn-cyan flex items-center justify-center gap-3 py-3.5 px-5 rounded-xl font-extrabold text-sm w-full"
+          >
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4" fill="currentColor"/>
+              <path d="M12 8h8.6M8.5 14L4.2 6.6M15.5 14l-4.3 7.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
             </svg>
-            <span>YouTube</span>
-          </span>
+            <span>Instalar na Chrome Web Store</span>
+          </a>
 
-          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950/90 border border-rose-500/35 text-slate-100 text-xs font-extrabold shadow-sm">
-            <svg class="w-3.5 h-3.5 text-rose-500" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M8 5v14l11-7z"/>
-            </svg>
-            <span>Netflix</span>
-          </span>
-
-          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950/90 border border-sky-400/35 text-slate-100 text-xs font-extrabold shadow-sm">
-            <svg class="w-3.5 h-3.5 text-sky-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M8 5v14l11-7z"/>
-            </svg>
-            <span>Prime Video</span>
-          </span>
+          <p class="text-[11px] text-slate-300 text-center leading-relaxed">
+            Instalação oficial via <strong>Chrome Web Store</strong> (também instalável em navegadores compatíveis com extensões do Chrome) já com a <strong>v15.6.4</strong>.
+          </p>
         </div>
 
-        <!-- Selos de Privacidade e Confiança -->
-        <div class="pt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-300">
+        <!-- Microsoft Edge (Em análise pela Microsoft) -->
+        <div class="rounded-2xl bg-slate-950/90 border border-amber-400/35 p-4 flex flex-col justify-between gap-3.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-400/15 border border-amber-400/40 text-amber-300">
+              ⏳ v15.6.4 em análise pela Microsoft
+            </span>
+          </div>
+
+          <a
+            href="https://microsoftedge.microsoft.com/addons/detail/duo-captions-pro-legend/idpbhembijldcokjpmfifglgfkofploj?hl=pt-BR"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-edge-glow flex items-center justify-center gap-3 py-3.5 px-5 rounded-xl font-extrabold text-sm w-full"
+          >
+            <svg class="w-5 h-5 shrink-0 text-sky-400" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-9-9c3.8 0 7 2.4 8.3 5.7.4 1-.3 2.3-1.4 2.3H12a3 3 0 1 0 2.6 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Instalar no Microsoft Edge</span>
+          </a>
+
+          <p class="text-[11px] text-slate-400 text-center leading-relaxed">
+            A atualização <strong class="text-slate-200">v15.6.4</strong> está em revisão na loja da Microsoft e será liberada automaticamente em breve.
+          </p>
+        </div>
+      </div>
+
+      <!-- Seção de Compatibilidade com Identidade Visual Segura (Sem Logotipos Registrados) -->
+      <div class="pt-6 border-t border-sky-500/15 space-y-5">
+        <div class="text-center space-y-1">
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-sky-300">
+            Onde o Duo Captions Pro Funciona
+          </span>
+          <h3 class="text-base sm:text-lg font-extrabold text-white">
+            Integração direta nos principais players de vídeo da web
+          </h3>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-4 text-left">
+          <!-- Card YouTube -->
+          <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#1f0709] via-[#0b0f1c] to-[#070b14] border border-[#ff0033]/40 hover:border-[#ff0033]/80 p-5 transition group shadow-lg shadow-red-950/20">
+            <div class="absolute -right-6 -top-6 w-24 h-24 rounded-full bg-[#ff0033]/15 blur-2xl pointer-events-none"></div>
+
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-11 h-8 rounded-xl bg-[#ff0033] flex items-center justify-center text-white shadow-md shadow-red-600/30 shrink-0 group-hover:scale-105 transition-transform">
+                <svg class="w-4 h-4 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="block font-black text-base tracking-tight text-white">YouTube</span>
+                <span class="block text-[11px] font-semibold text-red-300/90">Vídeos, Aulas e Podcasts</span>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Legendas duplas em janela e tela cheia, clique na palavra, atalhos rápidos e <strong>Loop Infinito de frases (♾️)</strong>.
+            </p>
+          </div>
+
+          <!-- Card Netflix -->
+          <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#1d0608] via-[#0b0d14] to-[#06080f] border border-[#e50914]/40 hover:border-[#e50914]/80 p-5 transition group shadow-lg shadow-rose-950/20">
+            <div class="absolute -right-6 -top-6 w-24 h-24 rounded-full bg-[#e50914]/15 blur-2xl pointer-events-none"></div>
+
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-11 h-8 rounded-xl bg-[#141414] border border-[#e50914]/70 flex items-center justify-center text-[#e50914] font-black text-lg tracking-tighter shadow-md shadow-red-900/30 shrink-0 group-hover:scale-105 transition-transform">
+                ▶
+              </div>
+              <div>
+                <span class="block font-black text-base tracking-tight text-white">Netflix</span>
+                <span class="block text-[11px] font-semibold text-rose-300/90">Séries, Filmes e Documentários</span>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Exibe 2 idiomas simultâneos, oculta a legenda nativa do player e mantém os controles rápidos em tela cheia.
+            </p>
+          </div>
+
+          <!-- Card Prime Video -->
+          <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#061829] via-[#091120] to-[#060b16] border border-[#00a8e1]/40 hover:border-[#00a8e1]/80 p-5 transition group shadow-lg shadow-sky-950/25">
+            <div class="absolute -right-6 -top-6 w-24 h-24 rounded-full bg-[#00a8e1]/15 blur-2xl pointer-events-none"></div>
+
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-11 h-8 rounded-xl bg-[#00a8e1]/15 border border-[#00a8e1]/60 flex flex-col items-center justify-center text-[#00a8e1] shadow-md shadow-sky-900/30 shrink-0 group-hover:scale-105 transition-transform">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+                <span class="w-5 h-[2px] rounded-full bg-[#00a8e1] -mt-0.5"></span>
+              </div>
+              <div>
+                <span class="block font-black text-base tracking-tight text-white">
+                  Prime <span class="text-[#38bdf8]">Video</span>
+                </span>
+                <span class="block text-[11px] font-semibold text-sky-300/90">Catálogo de Filmes e Séries</span>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Tradução instantânea de filmes e séries com painel flutuante nativo e dicionário com pronúncia ao clicar.
+            </p>
+          </div>
+        </div>
+
+        <!-- Selos de Privacidade + Aviso Legal Nominativo -->
+        <div class="pt-2 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-300">
           <span class="inline-flex items-center gap-1.5">
             <span class="text-emerald-400 font-bold">🛡️</span> Publicado nas Lojas Oficiais
           </span>
@@ -599,6 +725,10 @@
             <span class="text-amber-400 font-bold">⚡</span> Teste grátis sem cartão de crédito
           </span>
         </div>
+
+        <p class="text-[11px] text-slate-500 text-center max-w-3xl mx-auto leading-relaxed">
+          Nota legal: Ferramenta independente desenvolvida para navegadores compatíveis. YouTube, Netflix e Prime Video são marcas registradas de seus respectivos proprietários e são citadas apenas para fins descritivos de compatibilidade técnica, sem qualquer vínculo, patrocínio ou endosso oficial.
+        </p>
       </div>
     </div>
   </section>
@@ -606,9 +736,7 @@
   <!-- Recursos -->
   <section id="recursos" class="max-w-6xl mx-auto px-4 sm:px-5 py-8 sm:py-10 reveal">
     <div class="cyber-glass rounded-3xl p-5 sm:p-8 space-y-6">
-      <!-- Linha Superior: Imagem + Cabeçalho Alinhados Sem Espaço Morto -->
       <div class="grid lg:grid-cols-12 gap-6 items-center">
-        <!-- Coluna da Imagem (Ocupa 100% da altura sem sobras) -->
         <div class="lg:col-span-7 order-2 lg:order-1">
           <div class="rounded-2xl overflow-hidden border border-sky-400/45 bg-slate-950 shadow-xl group">
             <img
@@ -618,7 +746,6 @@
               referrerpolicy="no-referrer"
               class="w-full h-auto object-cover block transition-transform duration-500 group-hover:scale-[1.02]"
             >
-            <!-- Faixa de conversão integrada abaixo da arte (zero sobreposição no mobile) -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-3 bg-slate-950 border-t border-amber-400/35 text-xs">
               <span class="font-extrabold text-white">
                 👑 Aprenda 3x mais rápido: <span class="text-yellow-300">Repita, ouça e salve cada fala</span>
@@ -630,7 +757,6 @@
           </div>
         </div>
 
-        <!-- Coluna de Texto Compacta e Direta -->
         <div class="lg:col-span-5 order-1 lg:order-2 space-y-3.5">
           <span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-sky-500/15 border border-sky-400/35 text-sky-300">
             Tecnologia Cyber HUD
@@ -639,10 +765,9 @@
             Controle total sem tirar os olhos do vídeo
           </h2>
           <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-            Com a barra flutuante inteligente direto no player do YouTube (inclusive em <strong>Tela Cheia</strong>), você repete a frase exata em <strong>Loop Infinito no YouTube (♾️)</strong>, traduz palavras com 1 clique e exporta seu vocabulário para o <strong>Anki</strong>.
+            Com o novo <strong>Painel Flutuante Nativo</strong> direto no player (inclusive em <strong>Tela Cheia</strong>), você ajusta idiomas, tamanho da fonte, temas visuais, repete a frase em <strong>Loop Infinito no YouTube (♾️)</strong> e exporta seu vocabulário para o <strong>Anki</strong>.
           </p>
 
-          <!-- Mini-badges de atalho e compatibilidade para preencher harmonicamente -->
           <div class="flex flex-wrap gap-2 pt-1 text-[11px]">
             <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-slate-200 font-semibold">
               ⌨️ Atalho: <strong class="text-sky-300 font-mono">Alt+Shift+R</strong>
@@ -657,9 +782,7 @@
         </div>
       </div>
 
-      <!-- Grade Inferior em 4 Colunas (Zero espaço vazio no desktop e empilhada no mobile) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 pt-2 border-t border-sky-500/15">
-        <!-- Card 1: Loop Infinito No YouTube-->
         <div class="p-4 rounded-2xl bg-gradient-to-br from-sky-950/85 via-slate-950 to-indigo-950/75 border border-sky-400/45 hover:border-sky-300 transition">
           <div class="flex items-center justify-between mb-2">
             <span class="w-8 h-8 rounded-lg bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-base">♾️</span>
@@ -667,11 +790,10 @@
           </div>
           <h3 class="text-sm font-extrabold text-white">Loop Infinito no YouTube</h3>
           <p class="text-xs text-slate-300 mt-1 leading-relaxed">
-            Repete a fala exata sem parar no <strong>YouTube</strong> até você dominar 100%.
+            Repete a fala exata sem parar no <strong>YouTube</strong> até você dominar 100% da pronúncia.
           </p>
         </div>
 
-        <!-- Card 2: 9 Temas Visuais -->
         <div class="p-4 rounded-2xl bg-slate-950/90 border border-purple-400/35 hover:border-purple-300/70 transition">
           <div class="flex items-center justify-between mb-2">
             <span class="w-8 h-8 rounded-lg bg-purple-500/20 border border-purple-400/40 flex items-center justify-center text-base">🎨</span>
@@ -683,7 +805,6 @@
           </p>
         </div>
 
-        <!-- Card 3: Dicionário com 1 Clique -->
         <div class="p-4 rounded-2xl bg-slate-950/90 border border-sky-500/25 hover:border-sky-400/55 transition">
           <div class="flex items-center justify-between mb-2">
             <span class="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-400/35 flex items-center justify-center text-base">👆</span>
@@ -695,7 +816,6 @@
           </p>
         </div>
 
-        <!-- Card 4: Vocabulário & Anki -->
         <div class="p-4 rounded-2xl bg-slate-950/90 border border-sky-500/25 hover:border-sky-400/55 transition">
           <div class="flex items-center justify-between mb-2">
             <span class="w-8 h-8 rounded-lg bg-amber-500/15 border border-amber-400/35 flex items-center justify-center text-base">🗂️</span>
@@ -733,7 +853,6 @@
         </button>
       </div>
 
-      <!-- Tela Simulada do Player -->
       <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 bg-gradient-to-br from-slate-900 via-slate-950 to-indigo-950/70 p-6 sm:p-10 min-h-[210px] flex flex-col justify-between">
         <div class="flex items-center justify-between text-[11px] text-slate-400">
           <span class="flex items-center gap-1.5">
@@ -745,7 +864,6 @@
           </span>
         </div>
 
-        <!-- Caixa de Legenda Dupla Dinâmica -->
         <div id="simCaptionBox" class="my-4 mx-auto max-w-2xl w-full rounded-xl px-5 py-4 text-center transition-all duration-300 bg-[#070b14]/90 backdrop-blur-md border border-sky-400/50 shadow-[0_10px_30px_rgba(2,132,199,0.28)]">
           <p id="simTextoEn" class="text-base sm:text-xl font-extrabold text-white tracking-tight">
             "Subscribe to Duo Captions Pro right now and take your English to the next level!"
@@ -760,7 +878,6 @@
         </div>
       </div>
 
-      <!-- Seletor dos 9 Temas Reais da Extensão -->
       <div class="flex flex-wrap items-center justify-center gap-2">
         <button type="button" onclick="aplicarTemaSimulador('cyber-hud')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 border border-sky-400/45 text-sky-300 hover:bg-sky-500/20 transition cursor-pointer">🔮 Cyber HUD</button>
         <button type="button" onclick="aplicarTemaSimulador('transparent-clean')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 border border-slate-600 text-slate-200 hover:bg-slate-800 transition cursor-pointer">✨ Transparente</button>
@@ -808,11 +925,26 @@
           <p class="text-xs text-slate-400 mb-6">Renovado automaticamente todos os dias • Sem cartão.</p>
 
           <ul class="space-y-3 text-sm text-slate-200 border-t border-slate-800 pt-5">
-            <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> 10 minutos grátis todos os dias, sem precisar assinar</li>
-            <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Legendas duplas Inglês ↔ Português</li>
-            <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> YouTube, Netflix e Prime Video</li>
-            <li class="flex items-center gap-2.5"><span class="text-emerald-400 font-bold">✓</span> Pronúncia em áudio e tema Cyber HUD</li>
-            <li class="flex items-center gap-2.5 text-slate-500"><span class="font-bold">✕</span> Sem Loop Infinito no YouTube (♾️) e Vocabulário salvo</li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold shrink-0">✓</span>
+              <span>10 minutos grátis todos os dias, sem precisar assinar</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold shrink-0">✓</span>
+              <span>Legendas duplas Inglês ↔ Português</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold shrink-0">✓</span>
+              <span>Ocultação da legenda nativa (janela e tela cheia)</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold shrink-0">✓</span>
+              <span>Clique na palavra (tradução + áudio) e tema Cyber HUD</span>
+            </li>
+            <li class="flex items-start gap-2.5 text-slate-500">
+              <span class="font-bold shrink-0">✕</span>
+              <span>Sem 32 idiomas, Loop Infinito (♾️) e Vocabulário salvo</span>
+            </li>
           </ul>
         </div>
 
@@ -837,7 +969,6 @@
               </span>
             </div>
 
-            <!-- Preço com destaque do desconto -->
             <div class="my-3">
               <div class="flex items-center gap-2 text-xs text-slate-400">
                 <span>De <span class="line-through text-slate-500 font-semibold">R$ 12,90</span> por apenas:</span>
@@ -852,7 +983,6 @@
               </p>
             </div>
 
-            <!-- Box interativo do Cupom DUOBLACK -->
             <div class="mb-5 p-3 rounded-xl bg-amber-400/10 border border-dashed border-amber-400/60 flex items-center justify-between gap-2">
               <div class="text-left">
                 <p class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">
@@ -872,11 +1002,26 @@
             </div>
 
             <ul class="space-y-3 text-sm text-slate-200 border-t border-rose-500/20 pt-4">
-              <li class="flex items-center gap-2.5"><span class="text-amber-400 font-bold">✓</span> Uso ilimitado sem limite de 10 min/dia</li>
-              <li class="flex items-center gap-2.5"><span class="text-amber-400 font-bold">✓</span> Legendas duplas Inglês ↔ Português</li>
-              <li class="flex items-center gap-2.5"><span class="text-amber-400 font-bold">✓</span> Repetição Infinita (Loop ♾️) e por trechos no YouTube</li>
-              <li class="flex items-center gap-2.5"><span class="text-amber-400 font-bold">✓</span> Banco de Vocabulário salvo no navegador</li>
-              <li class="flex items-center gap-2.5"><span class="text-amber-400 font-bold">✓</span> Todos os temas visuais (Cyber HUD, Dark Glass, Neon)</li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold shrink-0">✓</span>
+                <span>Uso ilimitado sem bloqueio diário de 10 min</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold shrink-0">✓</span>
+                <span><strong>32 idiomas liberados</strong> (ES, FR, DE, IT, JA, KO, ZH e +)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold shrink-0">✓</span>
+                <span>Repetição Infinita (Loop ♾️) e Auto-Repetição no YouTube</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold shrink-0">✓</span>
+                <span>Banco de Vocabulário + Exportação Anki (.CSV / .TXT)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold shrink-0">✓</span>
+                <span>Todos os 9 temas visuais e atalhos de teclado</span>
+              </li>
             </ul>
           </div>
 
@@ -923,11 +1068,26 @@
             </div>
 
             <ul class="space-y-3 text-sm text-slate-100 border-t border-yellow-500/20 pt-5">
-              <li class="flex items-center gap-2.5"><span class="text-yellow-300 font-bold">★</span> 12 meses completos de acesso Pro ilimitado</li>
-              <li class="flex items-center gap-2.5"><span class="text-yellow-300 font-bold">★</span> Legendas duplas Inglês ↔ Português</li>
-              <li class="flex items-center gap-2.5"><span class="text-yellow-300 font-bold">★</span> Repetição Infinita (Loop ♾️) e Auto-Repetição no YouTube</li>
-              <li class="flex items-center gap-2.5"><span class="text-yellow-300 font-bold">★</span> Mineração ilimitada de frases</li>
-              <li class="flex items-center gap-2.5"><span class="text-yellow-300 font-bold">★</span> Todas as atualizações futuras incluídas</li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-yellow-300 font-bold shrink-0">★</span>
+                <span>12 meses completos de acesso Pro ilimitado</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-yellow-300 font-bold shrink-0">★</span>
+                <span>Todos os <strong>32 idiomas</strong> liberados com troca rápida</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-yellow-300 font-bold shrink-0">★</span>
+                <span>Repetição Infinita (Loop ♾️) e Auto-Repetição no YouTube</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-yellow-300 font-bold shrink-0">★</span>
+                <span>Mineração ilimitada de frases + exportação Anki</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-yellow-300 font-bold shrink-0">★</span>
+                <span>Todas as atualizações futuras incluídas</span>
+              </li>
             </ul>
           </div>
 
@@ -963,7 +1123,7 @@
         </div>
         <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800 space-y-1.5">
           <span class="text-xs font-black text-sky-400">PASSO 3</span>
-          <p class="font-bold text-white">Crie sua senha e aproveite</p>
+          <p class="font-bold text-white">Crie sua senha e aperte Enter</p>
           <p class="text-slate-400 text-xs leading-relaxed">Sua conta Pro é validada automaticamente e todos os recursos são liberados na hora.</p>
         </div>
       </div>
@@ -984,7 +1144,6 @@
       </div>
 
       <div class="space-y-3 text-sm">
-        <!-- 1. Produto / Curso / Certificado -->
         <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
           <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
             <span class="flex items-center gap-2.5">
@@ -994,11 +1153,10 @@
             <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
           </summary>
           <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
-            <strong>Não.</strong> O Duo Captions Pro é uma <strong>extensão (ferramenta) para navegador</strong> (Google Chrome e Microsoft Edge) e <strong>não emite certificado</strong>. Ele não vende aulas gravadas nem apostilas: você instala no computador e ele exibe legendas duplas (Inglês + Português ao mesmo tempo), dicionário com 1 clique e repetição de trechos diretamente nos vídeos do YouTube, Netflix e Prime Video.
+            <strong>Não.</strong> O Duo Captions Pro é uma <strong>extensão (ferramenta) para navegador</strong> (Google Chrome e Microsoft Edge) e <strong>não emite certificado</strong>. Ele não vende aulas gravadas nem apostilas: você instala no computador e ele exibe legendas duplas (Inglês + Português ou outros 30 idiomas no Pro), dicionário com 1 clique e repetição de trechos diretamente nos vídeos do YouTube, Netflix e Prime Video.
           </p>
         </details>
 
-        <!-- 2. Compatibilidade Celular x PC -->
         <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
           <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
             <span class="flex items-center gap-2.5">
@@ -1012,7 +1170,6 @@
           </p>
         </details>
 
-        <!-- 3. Teste Grátis -->
         <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-emerald-400/55 p-4 transition">
           <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
             <span class="flex items-center gap-2.5">
@@ -1022,11 +1179,10 @@
             <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
           </summary>
           <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
-            <strong>Não.</strong> Basta instalar a extensão no Chrome ou Edge e dar play no vídeo. Seus <strong>10 minutos gratuitos</strong> são renovados automaticamente todos os dias, sem pedir cartão de crédito ou cadastro prévio.
+            <strong>Não.</strong> Basta instalar a extensão no Chrome ou Edge e dar play no vídeo. Seus <strong>10 minutos gratuitos</strong> são cronometrados apenas enquanto a extensão está ativa no vídeo e renovados automaticamente todos os dias, sem pedir cartão de crédito ou cadastro prévio.
           </p>
         </details>
 
-        <!-- 4. Requisitos dos Vídeos -->
         <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
           <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
             <span class="flex items-center gap-2.5">
@@ -1036,11 +1192,10 @@
             <span class="text-sky-400 font-black text-lg group-open:rotate-45 transition-transform shrink-0">+</span>
           </summary>
           <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
-            Funciona em qualquer vídeo, filme ou série que possua <strong>legenda (CC) disponível no player</strong> (incluindo legendas geradas automaticamente pelo YouTube). Caso um vídeo específico não tenha nenhuma faixa de legenda ativada na plataforma, não há texto para traduzir.
+            Funciona em qualquer vídeo, filme ou série que possua <strong>legenda oculta (CC) disponível no player</strong> (incluindo legendas geradas automaticamente pelo YouTube). Caso o CC esteja desligado no player, a versão <strong>15.6.4</strong> exibe um alerta avisando para você ativá-lo.
           </p>
         </details>
 
-        <!-- 5. Cupom Black Friday -->
         <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-amber-400/55 p-4 transition">
           <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
             <span class="flex items-center gap-2.5">
@@ -1054,7 +1209,6 @@
           </p>
         </details>
 
-        <!-- 6. Cancelamento -->
         <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
           <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
             <span class="flex items-center gap-2.5">
@@ -1078,7 +1232,6 @@
           </div>
         </details>
 
-        <!-- 7. Privacidade -->
         <details class="group rounded-xl bg-slate-950/80 border border-slate-800 open:border-sky-400/55 p-4 transition">
           <summary class="font-bold text-white cursor-pointer list-none flex items-center justify-between gap-3">
             <span class="flex items-center gap-2.5">
@@ -1093,7 +1246,6 @@
         </details>
       </div>
 
-      <!-- Chamada final após sanar as dúvidas -->
       <div class="pt-4 border-t border-sky-500/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
         <p class="text-xs sm:text-sm text-slate-300">
           Pronto para testar na prática com <strong class="text-emerald-300">10 minutos grátis por dia</strong>?
@@ -1124,11 +1276,11 @@
   <footer class="max-w-6xl mx-auto px-5 pt-8 pb-20 md:pb-8 border-t border-slate-800/80 text-center space-y-3">
     <div class="flex flex-wrap items-center justify-center gap-4 text-xs">
       <a href="https://chromewebstore.google.com/detail/pcfpiffgnfjlkifnpicpnplilpmacggi?utm_source=item-share-cb" target="_blank" rel="noopener noreferrer" class="text-sky-300 hover:underline font-semibold">
-        Chrome Web Store
+        Chrome Web Store (v15.6.4)
       </a>
       <span class="text-slate-600">•</span>
       <a href="https://microsoftedge.microsoft.com/addons/detail/duo-captions-pro-legend/idpbhembijldcokjpmfifglgfkofploj?hl=pt-BR" target="_blank" rel="noopener noreferrer" class="text-sky-300 hover:underline font-semibold">
-        Microsoft Edge Add-ons
+        Microsoft Edge Add-ons (v15.6.4 em análise)
       </a>
       <span class="text-slate-600">•</span>
       <a href="https://billing.stripe.com/p/login/eVqbJ03YY8Vz0ZOeNkcjS00" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline font-semibold">
@@ -1137,7 +1289,7 @@
     </div>
     <div class="flex items-center justify-center gap-2.5">
       <img src="https://i.imgur.com/fmMUiiQ.png" alt="Duo Captions Pro" referrerpolicy="no-referrer" class="w-6 h-6 rounded-md object-cover">
-      <span class="text-xs font-bold text-slate-300">Duo Captions Pro</span>
+      <span class="text-xs font-bold text-slate-300">Duo Captions Pro v15.6.4</span>
     </div>
     <p class="text-xs text-slate-400">
       © 2026 Duo Captions Pro — Todos os direitos reservados.
@@ -1164,9 +1316,8 @@
   </div>
 
   <script>
-        const isMobile = window.innerWidth <= 768;
+    const isMobile = window.innerWidth <= 768;
 
-    // Animação de entrada apenas no desktop (no mobile já nasce visível sem gastar memória)
     if (isMobile) {
       document.querySelectorAll('.reveal').forEach((el) => el.classList.add('visible'));
     } else {
@@ -1180,7 +1331,6 @@
 
       document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-      // Efeito 3D no card principal apenas no desktop
       const tiltCard = document.getElementById('heroTiltCard');
       if (tiltCard) {
         tiltCard.addEventListener('mousemove', (e) => {
@@ -1195,7 +1345,6 @@
       }
     }
 
-    // Função para copiar o cupom DUOBLACK com fallback seguro para iframes
     let toastTimeout;
     function copiarCupom(codigo, botao) {
       const tempInput = document.createElement('input');
@@ -1213,7 +1362,6 @@
       }
       document.body.removeChild(tempInput);
 
-      // Feedback visual no botão clicado
       if (botao) {
         const textoOriginal = botao.innerHTML;
         botao.innerHTML = '✓ Copiado!';
@@ -1222,7 +1370,6 @@
         }, 2000);
       }
 
-      // Exibe notificação toast flutuante
       const toast = document.getElementById('couponToast');
       if (toast) {
         toast.classList.remove('opacity-0', 'translate-y-3');
@@ -1235,7 +1382,6 @@
       }
     }
 
-    // Lógica do Simulador com as cores exatas do styles.css da extensão
     const temasSimulador = {
       'cyber-hud': {
         nome: '🔮 Cyber HUD (Grátis)',
@@ -1341,7 +1487,7 @@
       }
     }
 
-        if (!isMobile) {
+    if (!isMobile) {
       setInterval(() => {
         const box = document.getElementById('simCaptionBox');
         if (!box) return;
